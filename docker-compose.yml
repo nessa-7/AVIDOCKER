@@ -23,6 +23,7 @@ services:
       - mysql
     environment:
       DATABASE_URL: mysql://root:root@mysql:3306/avi
+    command: sh -c "npx prisma generate && npm run start"
 
   frontend:
     build: ./www/avifront
